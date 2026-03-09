@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="CSS.css">
+<title></title>
+
+</head>
+<body>
+
+<div class="container">
+  <aside>
+    <button onclick="pokaz(1)">Pokaz div 1</button>
+    <br>
+    <br>
+    <button onclick="pokaz(2)">Pokaz div 2</button>
+    <br>
+    <br>
+    <button onclick="pokaz(3)">Pokaz div 3</button>
+
+  </aside>
+
+  <main>
+    <div id="qw">g</div>
+    <div id="qwe">g</div>
+    <div id="qwer">g</div>
+  </main>
+</div>
+
+
+<script>
+
+function pokaz(nr){
+
+document.getElementById("qw").style.visibility="hidden";
+document.getElementById("qwe").style.visibility="hidden";
+document.getElementById("qwer").style.visibility="hidden";
+
+if(nr==1){
+document.getElementById("qw").style.visibility="visible";
+}
+
+if(nr==2){
+document.getElementById("qwe").style.visibility="visible";
+}
+
+if(nr==3){
+document.getElementById("qwer").style.visibility="visible";
+}
+
+}
+
+</script>
+</body>
+</html>

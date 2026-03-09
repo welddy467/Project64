@@ -1,0 +1,45 @@
+
+  .container {
+    display: flex;
+  }
+
+  aside {
+    width: 30%;
+    background: lightgray;
+    height: 937px;
+  }
+
+  main {
+    width: 70%;
+    background: rgb(213, 221, 224);
+  }
+
+
+#qw{
+  background-color: rgb(228, 153, 153);
+  height: 50px;
+      width: 50px;
+margin-left: 250px;
+
+}
+
+#qwe{
+  background-color: rgb(204, 91, 91);
+    height: 50px;
+    width: 50px;
+margin-left: 200px;
+}
+
+#qwer{
+  background-color: rgb(218, 31, 25);
+    height: 50px;
+    width: 50px;
+margin-left: 150px;
+
+}
+
+
+button{
+  margin-top: 10px;
+  margin-left: 40%;
+}
